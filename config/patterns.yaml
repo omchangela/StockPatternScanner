@@ -1,0 +1,16 @@
+patterns:
+  - name: "CDLENGULFING"
+    talib_func: "CDLENGULFING"
+    enabled: true
+  - name: "CDLHAMMER"
+    talib_func: "CDLHAMMER"
+    enabled: true
+  - name: "CDLDOJI"
+    talib_func: "CDLDOJI"
+    enabled: true
+  - name: "CDLBULL"
+    talib_func: "CDLBELT_BLOCK"
+    enabled: true
+  - name: "CDLRSI"
+    custom_logic: "rsi_lt_30"
+    enabled: true
